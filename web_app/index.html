@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test — by Param Sangani</title>
+    <meta name="description" content="A modern typing speed trainer built by Param Sangani. Track WPM, accuracy, and beat your high score across multiple difficulty levels.">
+    <meta name="author" content="Param Sangani">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Roboto+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container glass-panel">
+
+        <header>
+            <h1>Typing Speed Test</h1>
+            <p class="subtitle">by <strong>Param Sangani</strong></p>
+
+            <div class="settings-bar">
+                <label for="time-limit-select">Time:</label>
+                <select id="time-limit-select" class="glass-select">
+                    <option value="15">15s</option>
+                    <option value="30">30s</option>
+                    <option value="60" selected>60s</option>
+                    <option value="120">120s</option>
+                </select>
+
+                <label for="difficulty-select">Difficulty:</label>
+                <select id="difficulty-select" class="glass-select">
+                    <option value="normal" selected>Normal</option>
+                    <option value="numbers">Numbers</option>
+                    <option value="hard">Hard (Symbols)</option>
+                </select>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat-box">
+                    <span class="stat-label">Time Left</span>
+                    <span class="stat-value" id="time-display">--</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">WPM</span>
+                    <span class="stat-value" id="wpm-display">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Accuracy</span>
+                    <span class="stat-value" id="acc-display">100%</span>
+                </div>
+                <div class="stat-box error-box">
+                    <span class="stat-label">Mistakes</span>
+                    <span class="stat-value" id="mistakes-display">0</span>
+                </div>
+                <div class="stat-box highlight">
+                    <span class="stat-label">Best WPM</span>
+                    <span class="stat-value" id="highscore-display">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="text-display-container">
+                <p id="text-display">Click <strong>Start</strong> to begin your typing test…</p>
+            </div>
+
+            <div class="input-section">
+                <input type="text" id="type-input" placeholder="Start typing here…"
+                       disabled autocomplete="off" autocorrect="off"
+                       autocapitalize="off" spellcheck="false">
+            </div>
+
+            <div class="controls">
+                <button id="restart-btn" class="btn primary-btn">▶ Start / Restart</button>
+            </div>
+
+            <div id="result-message" class="hidden">
+                <h2 id="final-rating-text"></h2>
+                <h3 id="final-wpm-text"></h3>
+                <div class="result-details">
+                    <span>Accuracy: <strong id="final-acc"></strong></span>
+                    <span>Mistakes: <strong id="final-mistakes"></strong></span>
+                </div>
+                <div id="new-highscore-prompt" class="hidden">
+                    <p class="highlight-text">🏆 New High Score!</p>
+                    <div class="name-entry">
+                        <input type="text" id="player-name-input"
+                               placeholder="Enter your name" maxlength="20">
+                        <button id="save-score-btn" class="btn secondary-btn">Save</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="leaderboard-section">
+                <h3>🏅 Top 5 — Current Category</h3>
+                <div id="leaderboard-empty" class="lb-empty hidden">No scores yet — be the first!</div>
+                <ul id="leaderboard-list"></ul>
+            </div>
+        </main>
+
+        <footer>
+            <p>Developed by <strong>Param Sangani</strong> &nbsp;·&nbsp; Typing Speed Test v2.0</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
