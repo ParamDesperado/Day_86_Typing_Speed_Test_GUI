@@ -3,8 +3,7 @@
 A modern, highly interactive typing speed trainer built to help you track your Words Per Minute (WPM), accuracy, and improve your typing skills across multiple difficulty levels. 
 
 ## 🌐 Live Demo
-[**Play the Live Version Here**](#) *(Add your live hosted website link here)*
-
+[**Play the Live Version Here**](https://day-86-typing-speed-test-gui.vercel.app/) 
 ## ✨ Features
 - **Real-time Stats:** Track WPM and Accuracy as you type.
 - **Multiple Difficulty Levels:** Challenge yourself with different word sets.
